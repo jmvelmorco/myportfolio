@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jamvel Morco | Portfolio</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons for vector graphics -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Custom Keyframe for Scroll Animation */
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .animate-slide-up {
+            animation: slideUp 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+            animation-delay: var(--delay, 0s);
+        }
+        .animate-on-scroll {
+            opacity: 0;
+        }
+        /* Smooth scrolling for anchors */
+        html {
+            scroll-behavior: smooth;
+            background-color: #0D1117; /* Primary Dark Background */
+        }
+    </style>
+    <script>
+        // Tailwind Configuration for Dark Theme
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary': '#0D1117',
+                        'secondary': '#161B22',
+                        'accent': '#58A6FF',
+                        'text-light': '#C9D1D9',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-primary text-text-light font-sans">
+
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-primary/95 backdrop-blur-sm shadow-xl shadow-black/30">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#hero" class="text-xl font-bold text-accent hover:text-white transition duration-300">Jamvel Morco</a>
+            <div class="space-x-4">
+                <a href="#about" class="text-sm font-medium hover:text-accent transition duration-300 rounded-lg px-2 py-1">About</a>
+                <a href="#activities" class="text-sm font-medium hover:text-accent transition duration-300 rounded-lg px-2 py-1">Activities</a>
+                <a href="#skills" class="text-sm font-medium hover:text-accent transition duration-300 rounded-lg px-2 py-1">Skills</a>
+                <a href="#contact" class="text-sm font-medium hover:text-accent transition duration-300 rounded-lg px-2 py-1">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="max-w-7xl mx-auto">
+
+        <!-- 1. HERO/LANDING SECTION -->
+        <section id="hero" class="h-screen flex flex-col justify-center items-center text-center p-8 bg-primary">
+            <div class="max-w-4xl animate-on-scroll" style="--delay: 0.1s;">
+                <!-- Portrait Image -->
+                <img src="profile.jpg"
+                     alt="Portrait of Jamvel Morco, Computer Science student"
+                     class="w-44 h-44 rounded-full mx-auto mb-6 object-cover border-4 border-accent shadow-2xl shadow-accent/50">
+
+                <h1 class="text-5xl sm:text-7xl font-extrabold mb-4 text-white leading-tight">
+                    Jamvel Morco
+                    <span class="block text-3xl sm:text-5xl text-accent font-medium mt-2">Aspiring CS Student</span>
+                </h1>
+                <p class="text-xl text-text-light/80 mb-8 max-w-2xl mx-auto">
+                    Eager to learn the ropes of programming, committed to understanding how technology works, and ready to improve my skills through every new project.
+                </p>
+                <a href="#contact" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-xl text-primary bg-accent hover:bg-white transition duration-300 shadow-lg shadow-accent/50 transform hover:scale-105">
+                    Let's Connect
+                </a>
+            </div>
+        </section>
+
+        <!-- 2. ABOUT ME SECTION -->
+        <section id="about" class="py-24 px-8 bg-secondary rounded-3xl mb-16 shadow-2xl shadow-black/50">
+            <h2 class="text-4xl font-bold text-center mb-16 text-white animate-on-scroll" style="--delay: 0.1s;">
+                About Me
+            </h2>
+            
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                
+                <!-- Portrait Image (About Section) -->
+                <div class="lg:w-1/3 animate-on-scroll" style="--delay: 0.3s;">
+                    <img src="profile.jpg"
+                         alt="Jamvel Morco studying at a desk"
+                         class="w-full h-auto rounded-xl object-cover shadow-2xl shadow-black/80 border border-secondary">
+                </div>
+                
+                <!-- About Text (Updated for Computer Science Student) -->
+                <div class="lg:w-2/3 space-y-6 text-lg animate-on-scroll" style="--delay: 0.5s;">
+                    <p>
+                        Hello! I'm Jamvel Morco, a Computer Science student who’s still learning the ropes of programming. I may not be an expert yet, but I’m eager to improve my skills and understand how technology works.
+                    </p>
+                    <p>
+                        I enjoy solving simple problems, exploring new ideas, and learning from every project I work on. This portfolio serves as a showcase for my development journey and my commitment to continuous skill improvement.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2.5 MY ACTIVITIES & EXPERIENCES SECTION -->
+        <section id="activities" class="py-16 px-8 mb-16">
+            <h2 class="text-4xl font-bold text-center mb-12 text-white animate-on-scroll" style="--delay: 0.1s;">
+                My Activities & Experiences
+            </h2>
+            <div class="max-w-4xl mx-auto bg-secondary p-8 md:p-12 rounded-xl shadow-2xl shadow-black/50 border border-primary animate-on-scroll" style="--delay: 0.3s;">
+                <ul class="space-y-6 text-lg text-text-light/90">
+                    <li class="flex items-start">
+                        <i data-lucide="award" class="w-6 h-6 text-accent flex-shrink-0 mt-1 mr-4"></i>
+                        <span>Participated in various school and online activities that enhanced **creativity and collaboration skills**.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-lucide="layout-template" class="w-6 h-6 text-accent flex-shrink-0 mt-1 mr-4"></i>
+                        <span>Helped in creating simple presentations and digital materials using **Canva and PowerPoint** for class projects.</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 3. SKILLS SECTION -->
+        <section id="skills" class="py-24 px-8">
+            <h2 class="text-4xl font-bold text-center mb-16 text-white animate-on-scroll" style="--delay: 0.1s;">
+                Skills and Strengths
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Skill Card 1: Computer Skills -->
+                <div class="bg-secondary p-8 rounded-xl shadow-lg border border-primary animate-on-scroll" style="--delay: 0.3s;">
+                    <i data-lucide="monitor" class="w-8 h-8 text-accent mb-4"></i>
+                    <h3 class="text-2xl font-semibold mb-3 text-white">Computer Skills</h3>
+                    <ul class="list-none space-y-2 text-text-light/80 mt-4">
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-400 mr-2"></i> Microsoft Word, Excel, PowerPoint</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-400 mr-2"></i> Google Docs, Sheets, Slides (Workspace)</li>
+                    </ul>
+                </div>
+
+                <!-- Skill Card 2: Design & Web Tools -->
+                <div class="bg-secondary p-8 rounded-xl shadow-lg border border-primary animate-on-scroll" style="--delay: 0.5s;">
+                    <i data-lucide="brush" class="w-8 h-8 text-accent mb-4"></i>
+                    <h3 class="text-2xl font-semibold mb-3 text-white">Design & Web Tools</h3>
+                    <ul class="list-none space-y-2 text-text-light/80 mt-4">
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-400 mr-2"></i> Canva, CapCut (Design & Video)</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-400 mr-2"></i> Basic HTML Editing</li>
+                    </ul>
+                </div>
+
+                <!-- Skill Card 3: Soft Skills -->
+                <div class="bg-secondary p-8 rounded-xl shadow-lg border border-primary animate-on-scroll" style="--delay: 0.7s;">
+                    <i data-lucide="users" class="w-8 h-8 text-accent mb-4"></i>
+                    <h3 class="text-2xl font-semibold mb-3 text-white">Soft Skills</h3>
+                    <ul class="list-none space-y-2 text-text-light/80 mt-4">
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-400 mr-2"></i> Teamwork & Communication</li>
+                        <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-green-400 mr-2"></i> Time Management & Adaptability</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 4. CONTACT SECTION -->
+        <section id="contact" class="py-24 px-8 bg-secondary rounded-t-3xl mt-16 shadow-2xl shadow-black/50">
+            <h2 class="text-4xl font-bold text-center mb-16 text-white animate-on-scroll" style="--delay: 0.1s;">
+                Get In Touch
+            </h2>
+
+            <div class="max-w-3xl mx-auto space-y-12">
+                <!-- Contact Details -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-center">
+                    <div class="animate-on-scroll" style="--delay: 0.3s;">
+                        <i data-lucide="mail" class="w-6 h-6 text-accent mx-auto mb-2"></i>
+                        <p class="text-sm font-medium">Email</p>
+                        <a href="mailto:mjamvel@gmail.com" class="text-text-light hover:text-accent">mjamvel@gmail.com</a>
+                    </div>
+                    <div class="animate-on-scroll" style="--delay: 0.5s;">
+                        <i data-lucide="phone" class="w-6 h-6 text-accent mx-auto mb-2"></i>
+                        <p class="text-sm font-medium">Phone</p>
+                        <a href="tel:09630769381" class="text-text-light hover:text-accent">09630769381</a>
+                    </div>
+                </div>
+
+                <!-- Simple Contact Form Placeholder -->
+                <form class="space-y-6 p-6 border border-primary rounded-xl animate-on-scroll" style="--delay: 0.9s;" onsubmit="handleFormSubmit(event)">
+                    <div class="text-center text-lg font-medium text-white">Send a Quick Message</div>
+                    <div>
+                        <input type="text" placeholder="Your Name" required
+                               class="w-full p-3 rounded-lg bg-primary border border-primary focus:border-accent focus:ring focus:ring-accent/50 text-text-light transition duration-200">
+                    </div>
+                    <div>
+                        <input type="email" placeholder="Your Email" required
+                               class="w-full p-3 rounded-lg bg-primary border border-primary focus:border-accent focus:ring focus:ring-accent/50 text-text-light transition duration-200">
+                    </div>
+                    <div>
+                        <textarea placeholder="Your Message" rows="4" required
+                                  class="w-full p-3 rounded-lg bg-primary border border-primary focus:border-accent focus:ring focus:ring-accent/50 text-text-light transition duration-200"></textarea>
+                    </div>
+                    <button type="submit" id="submit-btn"
+                            class="w-full px-6 py-3 border border-transparent text-base font-medium rounded-xl text-primary bg-accent hover:bg-white transition duration-300 shadow-lg shadow-accent/50">
+                        Send Message
+                    </button>
+                    <div id="status-message" class="text-center mt-4 hidden p-2 rounded-lg text-sm"></div>
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-8 text-sm text-text-light/60 border-t border-secondary mt-16">
+        <p>&copy; 2024 Jamvel Morco. All rights reserved. Built with passion and code.</p>
+    </footer>
+
+    <!-- JavaScript for Animations, Icons, and Form Handling -->
+    <script>
+        // 1. Initialize Lucide Icons
+        // This scans the page for 'data-lucide' attributes and replaces them with SVG icons.
+        lucide.createIcons();
+
+        // 2. Setup Scroll Animations
+        function setupAnimations() {
+            // Find all elements marked for animation
+            const elementsToAnimate = document.querySelectorAll('.animate-on-scroll');
+
+            if ('IntersectionObserver' in window) {
+                const observer = new IntersectionObserver((entries, observer) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('animate-slide-up');
+                            // Stop observing once it has animated
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, {
+                    rootMargin: '0px',
+                    threshold: 0.1 // Triggers when 10% of the element is visible
+                });
+
+                elementsToAnimate.forEach(el => {
+                    observer.observe(el);
+                });
+            } else {
+                // Fallback for older browsers (no animation, just show content)
+                elementsToAnimate.forEach(el => {
+                    el.classList.add('animate-slide-up');
+                });
+            }
+        }
+
+        // 3. Simple Form Submission Handler (Prevents actual submission)
+        function handleFormSubmit(event) {
+            event.preventDefault(); // Stop the default form submission
+            
+            const statusMessage = document.getElementById('status-message');
+            const submitBtn = document.getElementById('submit-btn');
+
+            statusMessage.classList.remove('hidden', 'bg-red-500/20', 'text-red-400');
+            statusMessage.classList.add('bg-green-500/20', 'text-green-400', 'block');
+            statusMessage.textContent = 'Thank you for your message! I will be in touch shortly.';
+            
+            submitBtn.textContent = 'Sent!';
+            submitBtn.disabled = true;
+
+            setTimeout(() => {
+                // Reset the form and status after a few seconds
+                event.target.reset();
+                statusMessage.classList.add('hidden');
+                submitBtn.textContent = 'Send Message';
+                submitBtn.disabled = false;
+            }, 4000);
+        }
+
+        // Start animations after the window loads
+        window.onload = setupAnimations;
+    </script>
+</body>
+</html>
